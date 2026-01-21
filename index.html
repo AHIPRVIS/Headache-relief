@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>AHIPRE Headache Relief</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+     <canvas id="starfield"></canvas>
+  <div class="app">
+    <header class="app-header">
+      <h1>Reduce Headache</h1>
+      <p class="subtitle">6‑minute calm space session</p>
+    </header>
+
+    <main class="session">
+      <div class="space-bg">
+  <div class="breath-orbit">
+    <div class="breath-core"></div>
+    <div class="neck-orbit"></div>
+  </div>
+</div>
+
+
+      <div class="instructions">
+        <p id="stepText">Press start when you feel a headache.</p>
+        <div id="timer">06:00</div>
+        <button id="startBtn">Start Session</button>
+      </div>
+    </main>
+  </div>
+
+  <audio id="bgSound" src="audiopink-noise.mp3" loop ></audio>
+  <audio id="voiceGuide" src="voice-intro.mp3"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
